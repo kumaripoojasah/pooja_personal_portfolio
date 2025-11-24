@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: url('https://img.freepik.com/free-vector/blue-futuristic-waves-background-with-computer-code-technology_53876-119584.jpg?semt=ais_hybrid&w=740&q=80') no-repeat center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            top: 0;
+            left: 0;
+        }
+
+        .container {
+            position: relative;
+            text-align: center;
+            color: white;
+            z-index: 1;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+            animation: slideDown 1.5s ease-out;
+        }
+
+        h2{
+            font-size: 20px;
+            margin-bottom: 40px;
+            color: #b36eb7;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        /* Common button style */
+.btn {
+    padding: 12px 28px;
+    margin: 10px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #0d0221;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+/* VIEW BUTTON (Green Neon) */
+.btn-view {
+    background-color: #22b046;
+    box-shadow: 0 0 12px #22b046;
+}
+
+.btn-view:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 18px #22b046, 0 0 35px #53e369;
+}
+
+/* DOWNLOAD BUTTON (Blue Neon) */
+.btn-download {
+    background-color: #00c8ff;
+    box-shadow: 0 0 12px #00c8ff;
+}
+
+.btn-download:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 18px #00c8ff, 0 0 35px #04eaff;
+}
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            0% { opacity: 0; transform: translateY(-50px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+   
+    
+    <h1>Welcome to My Portfolio</h1>
+ <h2>I’m Pooja Kumari, a passionate CSE student building skills in  Web Development & App Development, Python, AI, and UI/UX.
+</h2>
+    <h3>Let’s connect through my Resume & Bio-data! </h3>
+
+    <a href="resume.html">
+        <button class="btn btn-view">View Resume</button>
+    </a>
+    
+</a>
+
+    
+</div>
+
+</body>
+</html>
